@@ -1,5 +1,6 @@
 ﻿package com.example.myfirebase.view
 
+import com.example.pertemuan14.R
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -143,3 +144,4 @@ fun FormTambahSiswa(
         )
     }
 }
+

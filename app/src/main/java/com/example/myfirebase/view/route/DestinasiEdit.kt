@@ -1,5 +1,6 @@
 ﻿package com.example.myfirebase.view.route
 
+import com.example.pertemuan14.R
 import com.example.myfirebase.R
 
 object DestinasiEdit : DestinasiNavigasi {
@@ -8,3 +9,4 @@ object DestinasiEdit : DestinasiNavigasi {
     const val itemIdArg = "idSiswa"
     val routeWithArgs = "$route/{$itemIdArg}"
 }
+

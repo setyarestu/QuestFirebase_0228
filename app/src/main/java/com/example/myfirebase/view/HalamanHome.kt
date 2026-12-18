@@ -1,5 +1,6 @@
 ﻿package com.example.myfirebase.view
 
+import com.example.pertemuan14.R
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -191,3 +192,4 @@ fun DataSiswa(
         }
     }
 }
+
